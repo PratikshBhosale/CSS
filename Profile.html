@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card</title>
+
+    <style>
+        body{
+            margin:0;
+            background:#9fd3e5;
+            font-family:Arial, sans-serif;
+        }
+
+        .main{
+            width:850px;
+            height:500px;
+            margin:30px auto;
+            background:#c9e2ee;
+            border-radius:20px;
+            padding:30px;
+            box-sizing:border-box;
+            position:relative;
+            overflow:hidden;
+        }
+
+        /* Top right circle */
+        .circle1{
+            width:220px;
+            height:220px;
+            background:#6d8ff0;
+            border-radius:50%;
+            position:absolute;
+            top:-70px;
+            right:-70px;
+        }
+
+        .circle2{
+            width:120px;
+            height:120px;
+            background:white;
+            border-radius:50%;
+            position:absolute;
+            top:110px;
+            right:-50px;
+        }
+
+        .card{
+            width:100%;
+            height:100%;
+            border:2px solid white;
+            border-radius:20px;
+            padding:40px;
+            box-sizing:border-box;
+            position:relative;
+        }
+
+        .profile{
+            display:flex;
+            align-items:center;
+        }
+
+        .profile img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            border:8px solid white;
+            object-fit:cover;
+        }
+
+        .info{
+            margin-left:30px;
+        }
+
+        .info h1{
+            margin:0;
+            font-size:48px;
+        }
+
+        .info h3{
+            margin:10px 0;
+            color:#444;
+            font-size:28px;
+        }
+
+        .info p{
+            font-size:28px;
+            color:#333;
+            line-height:45px;
+        }
+
+        .stats{
+            display:flex;
+            gap:80px;
+            margin-left:180px;
+            margin-top:20px;
+        }
+
+        .stats h2{
+            margin:0;
+            font-size:45px;
+        }
+
+        .stats p{
+            margin:5px 0;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .buttons{
+            margin-left:180px;
+            margin-top:30px;
+        }
+
+        .follow{
+            width:220px;
+            height:70px;
+            background:#1d1d1d;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-size:32px;
+            cursor:pointer;
+        }
+
+        .view{
+            width:250px;
+            height:70px;
+            background:transparent;
+            border:2px solid #444;
+            border-radius:10px;
+            font-size:32px;
+            margin-left:20px;
+            cursor:pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+
+        <div class="card">
+
+            <div class="profile">
+
+        
+                <img src="img1.jpeg" alt="Profile">
+
+                <div class="info">
+
+                    <h1>Pratiksha Bhosale</h1>
+
+                    <h3>@pratiksha</h3>
+
+                    <p>
+                        I'm studying in TY Computer Engineering.<br>
+                        I love Web Development and learning new technologies.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="stats">
+
+                <div>
+                    <h2>15K</h2>
+                    <p>Views</p>
+                </div>
+
+                <div>
+                    <h2>82</h2>
+                    <p>Projects</p>
+                </div>
+
+                <div>
+                    <h2>1.3M</h2>
+                    <p>Followers</p>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <button class="follow">Follow</button>
+
+                <button class="view">View Profile</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

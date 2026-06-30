@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:white;
+}
+
+.box{
+    position:relative;
+    width:200px;
+    height:200px;
+}
+
+.square{
+    position:absolute;
+    border:4px solid black;
+    animation:rotate 3s linear infinite;
+}
+
+.square1{
+    width:150px;
+    height:150px;
+    top:25px;
+    left:25px;
+}
+
+.square2{
+    width:110px;
+    height:110px;
+    top:45px;
+    left:45px;
+    animation-duration:2s;
+}
+
+.square3{
+    width:70px;
+    height:70px;
+    top:65px;
+    left:65px;
+    animation-duration:1s;
+}
+
+@keyframes rotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <div class="square square1"></div>
+    <div class="square square2"></div>
+    <div class="square square3"></div>
+</div>
+
+</body>
+</html>

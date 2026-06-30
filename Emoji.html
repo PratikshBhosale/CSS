@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:gray;
+}
+
+.face{
+    width:250px;
+    height:250px;
+    background:gold;
+    border-radius:50%;
+    position:relative;
+    animation:bounce 2s infinite;
+}
+
+.eye{
+    width:50px;
+    height:50px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    top:60px;
+    overflow:hidden;
+}
+
+.left{left:50px;}
+.right{right:50px;}
+
+.pupil{
+    width:20px;
+    height:20px;
+    background:black;
+    border-radius:50%;
+    margin:15px;
+    animation:eye 2s infinite;
+}
+
+.mouth{
+    width:100px;
+    height:50px;
+    border-bottom:6px solid black;
+    border-radius:0 0 100px 100px;
+    position:absolute;
+    bottom:50px;
+    left:75px;
+}
+
+@keyframes eye{
+    25%{transform:translate(10px,0);}
+    50%{transform:translate(10px,10px);}
+    75%{transform:translate(-10px,10px);}
+    100%{transform:translate(0,0);}
+}
+
+@keyframes bounce{
+    50%{transform:translateY(-15px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="face">
+    <div class="eye left"><div class="pupil"></div></div>
+    <div class="eye right"><div class="pupil"></div></div>
+    <div class="mouth"></div>
+</div>
+
+</body>
+</html>

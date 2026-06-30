@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Instagram Logo</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+        }
+
+        .instagram{
+            width: 220px;
+            height: 220px;
+            background: linear-gradient(
+                45deg,
+                #f9ce34 0%,
+                #ee2a7b 50%,
+                #6228d7 100%
+            );
+            border-radius: 55px;
+            position: relative;
+        }
+
+        /* Outer Camera Border */
+        .outer{
+            width: 150px;
+            height: 150px;
+            border: 12px solid white;
+            border-radius: 30px;
+            position: absolute;
+            top: 35px;
+            left: 35px;
+        }
+
+        /* Inner Circle */
+        .inner{
+            width: 70px;
+            height: 70px;
+            border: 12px solid white;
+            border-radius: 45%;
+            position: absolute;
+            top: 65px;
+            left: 65px;
+        }
+
+        /* Small Dot */
+        .dot{
+            width: 18px;
+            height: 18px;
+            background: white;
+            border-radius: 50%;
+            position: absolute;
+            top: 55px;
+            right: 55px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="instagram">
+        <div class="outer"></div>
+        <div class="inner"></div>
+        <div class="dot"></div>
+    </div>
+
+</body>
+</html>
